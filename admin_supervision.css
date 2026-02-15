@@ -1,0 +1,68 @@
+
+
+.management-form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #cee4fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group select,
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.update-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #8A2BE2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.update-btn:hover {
+    background-color: #7B1FA2;
+}
+
+.management-display {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #d9c5e989;
+    border-radius: 8px;
+}
+
+.manager-item {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 600px) {
+    .management-form,
+    .management-display {
+        margin: 20px 10px;
+        width: auto;
+    }
+}

@@ -1,0 +1,99 @@
+
+
+.about-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 50px 20px;
+}
+
+.about-text {
+    flex: 1 1 300px;
+    text-align: justify;
+    padding-right: 20px;
+}
+
+.about-text h2 {
+    font-size: 28px;
+    color: #8A2BE2;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.about-image img.about.photo {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .about-image img.about.photo {
+        display: block;
+        height: 20%;
+    }
+}
+
+/* .management{
+    position: relative;
+    background-color: #8b44fd8b;
+    padding: 10px 20px;
+
+} */
+.management {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 15px;
+    background-color: #8b44fd8b;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.management p {
+    margin: 0;
+    padding: 10px 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    flex: 1 1 200px;
+    text-align: center;
+    min-width: fit-content;
+}
+
+@media (max-width: 600px) {
+    .management p {
+        flex: 1 1 100%;
+    }
+}
+
+.score {
+    margin-top: 20px;
+    display: flex;
+    background-color: #0658fd63;
+    padding: 10px 40px;
+}
+
+.score div {
+    text-align: center;
+    flex: 1 1 200px;
+}
+
+.score div h3 {
+    font-size: 24px;
+    color: #642bf4;
+}
+
+.score div p {
+    font-size: 18px;
+    color: #56147a;
+}
+

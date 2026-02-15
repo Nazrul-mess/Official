@@ -1,0 +1,208 @@
+
+/* Basic Styles */
+body {
+    font-family: Arial, sans-serif;
+    /* background-image:url(Photo/welcome.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: white; */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header with nav */
+header {
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    background-color:lightblue;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: rgb(26, 12, 230);
+    padding: 20px;
+    height: 40px;
+    position: relative;
+    border: 1px solid #04713e;
+}
+
+h1 a{
+    text-decoration: none;
+    color: rgb(26, 12, 230);
+}
+
+header h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 2em;
+}
+
+@media(max-width: 450px) {
+    header h1 {
+        font-size: 1.5em;
+    }
+}
+
+.logo.left {
+    width: 80px; /* Adjust the size of the logo as needed */
+    height: auto;
+    position: absolute;
+    top: 10px;
+    left:20px; /* Space between the logo and the title */
+}
+
+@media(max-width: 450px) {
+    .logo.left {
+        width: 60px;
+        left: 3%;
+    }
+}
+
+.logo.right {
+    width: 80px; /* Adjust the size of the logo as needed */
+    height: auto;
+    position: absolute;
+    top: 10px;
+    right: 20px;/* Space between the logo and the title */
+}
+
+/* Media query for narrow screens */
+@media screen and (max-width: 800px) {
+    
+    .logo.right {
+        display: none; /* Hide the right-side logo */
+    }
+}
+
+/* Navigation bar inside the header */
+.navbar {
+    background-color: #f3caa9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar a {
+    display: block;
+    color: rgb(57, 18, 12);
+    padding: 15px 25px;
+    text-decoration: none;
+}
+
+a.active,a:hover{
+    background-color:rgb(128, 158, 240);
+    
+}
+
+.navbar a:hover {
+    background-color: rgb(236, 149, 149);
+    color: rgb(64, 3, 245);
+}
+
+.navbar .icon {
+    display: none;
+}
+
+/* Responsive navigation menu */
+@media screen and (max-width: 800px) {
+    .navbar a {
+        display: none;
+    }
+    .navbar a.icon {
+        display: block;
+        position: absolute;
+        right: 1%;
+        background-color: #f3caa900;
+        border-radius: 8px; ;
+        top: 10px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .navbar.responsive {
+        position: static;
+        display: block;
+    }
+    .navbar.responsive a {
+        float: none;
+        display: block;
+        text-align: left;
+        background-color: #f3caa9;
+
+    }
+
+    /* Modify the selected item color on small screens */
+    .navbar.responsive a.active {
+        background-color: rgb(128, 158, 240);
+    }
+}
+
+footer .map-section,
+footer .Contact-section {
+    flex: 1;
+    min-width: 300px;
+    margin: 10px;
+}
+
+footer .map-section iframe {
+    width: 100%; /* Adjust iframe width to fit its container */
+    max-width: 400px; /* Limit maximum width */
+    height: 250px;
+    border: none;
+}
+
+@media (max-width: 350px) {
+
+    footer .map-section,
+    footer .Contact-section {
+    flex: 1;
+    min-width: 150px;
+    margin: 10px;
+}
+
+    footer .map-section iframe {
+        height: 200px;
+    }
+}
+
+footer {
+    text-align: center;
+    flex-direction: row;
+    line-height: 1.6;
+    background-color: #580579;
+    color: white;
+    padding: 20px;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+footer .social-icons {
+    margin-top: 30px;
+}
+
+footer .social-icons a {
+    margin: 0 10px;
+    color: rgb(179, 2, 249);
+    text-decoration: none;
+}
+
+ 
+/* Responsive styling for narrow screens */
+@media (max-width: 800px) {
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    footer .Contact-section {
+        text-align: center;
+        margin-right: 0;
+    }
+
+    footer .social-icons {
+        margin-top: 10px;
+    }
+}

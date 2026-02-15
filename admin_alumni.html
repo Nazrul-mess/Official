@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Alumni Profiles</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="admin_alumni.css">
+    <link rel="stylesheet" href="header_navbar.css">
+    <link rel="stylesheet" href="admin_header_navbar.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="jsonbin-db.js"></script>
+    <script src="admin_alumni.js"></script>
+    <script src="header_navbar.js"></script>
+    
+</head>
+
+<body>
+
+    <header>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo left">
+        <h1 class="title"><a href="index.html">NAZRUL MESS</a></h1>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo_right">
+    </header>
+
+    <div class="container">
+        <div class="management-header">
+            <h2>ALUMNI PROFILE MANAGEMENT</h2>
+            <p>Add or update alumni profiles</p>
+        </div>
+
+        <div class="action-buttons">
+            <button class="action-btn add-btn" onclick="openAddModal()">Add New Profile</button>
+        </div>
+
+        <div class="profiles-grid" id="alumniProfiles">
+            <section class="profile-container">
+                <div class="profile-details">
+                    <img src="https://drive.google.com/thumbnail?id=1V5p1Yq00WgafrJQ8k5QjK7TdX9y3ZJQK&sz=s800"
+                        alt="Profile Picture" class="profile-image">
+                    <div class="profile-info">
+                        
+                    </div>
+                </div>
+                <div class="profile-actions">
+                    <button class="action-btn edit-btn" onclick="openEditModal(this)">Edit</button>
+                    <button class="action-btn delete-btn" onclick="deleteProfile(this)">Delete</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+
+    <div class="modal" id="addModal">
+        <div class="modal-content">
+            <h3>Add New Profile</h3>
+            <form id="addForm" onsubmit="event.preventDefault(); addProfile(event);">
+                <img id="addImagePreview" class="image-preview"  src="Photo/profile_logo.png" alt="Profile Preview">
+                <div class="form-group">
+                    <label for="addGoogleDriveId" class="required-field">Google Drive Image URL or ID</label>
+                    <input type="text" id="addGoogleDriveId" required 
+                           placeholder="Paste Google Drive URL or file ID"
+                           onchange="updateImagePreview('addGoogleDriveId', 'addImagePreview')">
+                    
+                </div>
+                <div class="form-group">
+                    <label for="addName" class="required-field">Full Name</label>
+                    <input type="text" id="addName" required>
+                </div>
+                <div class="form-group">
+                    <label for="addDegree" class="required-field">Degree/Education</label>
+                    <input type="text" id="addDegree" required>
+                </div>
+                <div class="form-group">
+                    <label for="addVillage" class="required-field">Village/City</label>
+                    <input type="text" id="addVillage" required>
+                </div>
+                <div class="form-group">
+                    <label for="addPostOffice" class="required-field">Post Office</label>
+                    <input type="text" id="addPostOffice" required>
+                </div>
+                <div class="form-group">
+                    <label for="addDistrict" class="required-field">District</label>
+                    <input type="text" id="addDistrict" required>
+                </div>
+                <div class="form-group">
+                    <label for="addState" class="required-field">State</label>
+                    <input type="text" id="addState" required>
+                </div>
+                <div class="form-group">
+                    <label for="addProfession" class="required-field">Profession</label>
+                    <input type="text" id="addProfession" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="action-btn cancel-btn" onclick="closeAddModal()">Cancel</button>
+                    <button type="submit" class="action-btn submit-btn">Add Profile</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <div class="modal" id="editModal">
+        <div class="modal-content">
+            <h3>Edit Profile</h3>
+            <form id="editForm" onsubmit="event.preventDefault(); updateProfile(event);">
+                <img id="editImagePreview" class="image-preview" src="" alt="Profile Preview">
+                <div class="form-group">
+                    <label for="editGoogleDriveId" class="required-field">Google Drive Image URL or ID</label>
+                    <input type="text" id="editGoogleDriveId" required 
+                           onchange="updateImagePreview('editGoogleDriveId', 'editImagePreview')">
+                    
+                </div>
+                <div class="form-group">
+                    <label for="editName" class="required-field">Full Name</label>
+                    <input type="text" id="editName" required>
+                </div>
+                <div class="form-group">
+                    <label for="editDegree" class="required-field">Degree/Education</label>
+                    <input type="text" id="editDegree" required>
+                </div>
+                <div class="form-group">
+                    <label for="editVillage" class="required-field">Village/City</label>
+                    <input type="text" id="editVillage" required>
+                </div>
+                <div class="form-group">
+                    <label for="editPostOffice" class="required-field">Post Office</label>
+                    <input type="text" id="editPostOffice" required>
+                </div>
+                <div class="form-group">
+                    <label for="editDistrict" class="required-field">District</label>
+                    <input type="text" id="editDistrict" required>
+                </div>
+                <div class="form-group">
+                    <label for="editState" class="required-field">State</label>
+                    <input type="text" id="editState" required>
+                </div>
+                <div class="form-group">
+                    <label for="editProfession" class="required-field">Profession</label>
+                    <input type="text" id="editProfession" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="action-btn cancel-btn" onclick="closeEditModal()">Cancel</button>
+                    <button type="submit" class="action-btn submit-btn">Update</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+</body>
+
+</html>

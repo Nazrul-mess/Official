@@ -1,0 +1,102 @@
+/* mess_gallery.css */
+h2 {
+  text-align: center;
+  margin: 20px 0;
+  color: #333;
+}
+
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 40px;
+  padding: 20px;
+}
+
+.card {
+  background: #0471f757;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.307);
+  text-align: center;
+  font-size: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  position: relative;
+  width: 100%;
+  height: 150px;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 80%;
+  border-radius: 8px;
+}
+
+.video-card .play-icon {
+  position: absolute;
+  top: 30%;
+  left: 40%;
+  color: rgba(255, 255, 255, 0.623);
+  font-size: 30px;
+}
+
+.viewer-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.back-button {
+  padding: 10px 20px;
+  background: #8A2BE2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.back-button:hover {
+  background: #6b22b9;
+}
+
+.media-viewer {
+  width: 100%;
+  min-height: 500px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-viewer iframe,
+.media-viewer img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .gallery {
+      grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+      grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  }
+}

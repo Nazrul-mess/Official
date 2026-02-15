@@ -1,0 +1,169 @@
+/* login.css */
+body {
+    font-family: Arial, sans-serif;
+    background-image:url(Photo/login_background.webp);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-image: opacity(0.9);
+}
+    .login-box {
+        background: rgba(255, 255, 255, 0.514);
+        padding: 40px 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        width: 350px;
+        text-align: center;
+    }
+    
+    .login-box h2 {
+        margin-bottom: 20px;
+        color: #000000;
+
+        font-size: 28px;
+    }
+    
+    .login-box input {
+        display: block;
+        width: 90%;
+        margin: 15px 0;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        outline: none;
+        transition: border 0.3s;
+    }
+    
+    .login-box input:focus {
+        border: 2px solid #8A2BE2;
+    }
+    
+    .login-box button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        background-color: #8A2BE2;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+    
+    .login-box button:hover {
+        background-color: #6b22b9;
+        transform: scale(1.05);
+    }
+    
+    #error {
+        margin-top: 15px;
+        color: red;
+        font-size: 14px;
+    }
+    
+/* Styles for the Change Password Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(248, 242, 242, 0.175);
+}
+
+.modal-content {
+    background: rgb(196, 233, 246);
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 5px;
+    width: 300px;
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+
+
+.modal-body {
+    margin-bottom: 15px;
+}
+
+.modal-body input {
+    display: block;
+    width: 90%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.modal-body input:focus {
+    border-color: #8A2BE2;
+    
+}
+
+.modal-footer {
+    text-align: center;
+}
+
+.modal-footer button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.modal-footer button:hover {
+    opacity: 0.9;
+}
+
+.modal-footer button.submit {
+    background-color: #8A2BE2;
+    color: white;
+    margin-right: 10px;
+}
+
+.modal-footer button.submit:hover {
+    background-color: #6b22b9;
+}
+
+#passwordError {
+    color: red;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+    

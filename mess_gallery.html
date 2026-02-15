@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="mess_gallery.css">
+  <link rel="stylesheet" href="header_navbar.css">
+  <link rel="stylesheet" href="admin_header_navbar.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="jsonbin-db.js"></script>
+
+
+</head>
+<body>
+  <header>
+    <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo left">
+    <h1 class="title"><a href="index.html">NAZRUL MESS</a></h1>
+    <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo right">
+    <div class="search-icon" onclick="toggleSearch()">🔍</div>
+    
+    <div class="search-popup" id="searchPopup">
+      <span class="close-search" onclick="toggleSearch()"></span>
+      <input type="text" id="searchInput" placeholder="Search gallery...">
+    </div>
+  </header>
+
+  <h2>🖼️ Gallery</h2>
+  
+  <div class="gallery-container">
+    <div class="gallery" id="galleryGrid"></div>
+  </div>
+
+  <div class="viewer-container" id="viewerContainer" style="display:none;">
+    <button class="back-button" onclick="backToGallery()">🔙 Back to Gallery</button>
+    <div class="media-viewer" id="mediaViewer"></div>
+  </div>
+
+  <script src="mess_gallery.js"></script>
+  <script src="header_navbar.js"></script>
+  <script src="admin_header_navbar.js"></script>
+</body>
+</html>

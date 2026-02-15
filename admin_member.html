@@ -1,0 +1,66 @@
+<!-- admin_member.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Manage Members</title>
+    <link rel="stylesheet" href="admin_member.css">
+    <link rel="stylesheet" href="header_navbar.css">
+    <link rel="stylesheet" href="admin_header_navbar.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="jsonbin-db.js"></script>
+  
+</head>
+<body>
+    <header>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo left">
+        <h1 class="title"><a href="index.html">NAZRUL MESS</a></h1>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo_right">
+    </header>
+
+<h1 style="text-align:center;">Manage Members</h1>
+
+<div class="member-form">
+    <input type="text" id="memberName" placeholder="Name">
+    <input type="text" id="memberDept" placeholder="Department/Profession">
+    <div class="actions">
+        <button id="mainButton" onclick="addPresentMember()"style="background-color: green;">Add Present Member</button>
+    </div>
+</div>
+
+<h2 style="text-align:center;">Present Members</h2>
+<table id="presentTable">
+    <thead>
+        <tr>
+            <th>Sl. No.</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Reg. No.</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="presentTableBody"></tbody>
+</table>
+
+<h2 style="text-align:center;">Previous Members</h2>
+<table id="previousTable">
+    <thead>
+        <tr>
+            <th>Sl. No.</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Reg. No.</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="previousTableBody"></tbody>
+</table>
+
+<script src="admin_member.js"></script>
+<script src="header_navbar.js"></script>
+<script src="admin_header_navbar.js"></script>
+
+</body>
+</html>

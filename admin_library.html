@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Admin Panel</title>
+    <link rel="stylesheet" href="admin_library.css">
+    <link rel="stylesheet" href="header_navbar.css">
+    <link rel="stylesheet" href="admin_header_navbar.css">
+    <!-- Add these scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="jsonbin-db.js"></script>
+</head>
+<body>
+
+<header>
+    <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo left">
+    <h1 class="title"><a href="index.html">NAZRUL MESS</a></h1>
+    <div class="search-icon" onclick="toggleSearch()">🔍</div>
+    <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo right">
+    
+    <div class="search-popup" id="searchPopup">
+        <span class="close-search" onclick="toggleSearch()"></span>
+        <input type="text" id="searchInput" placeholder="Search library...">
+    </div>
+</header>
+
+<h1 style="text-align:center;">📚 Manage Library</h1>
+
+<div class="admin-form">
+    <div id="coverUrlContainer">
+        <input type="text" id="coverUrl" placeholder="Cover Image Google Drive Link">
+        <div id="imagePreview" style="display:none;">
+            <img src="" class="preview-image" id="previewImage">
+        </div>
+    </div>
+    <input type="text" id="itemLink" placeholder="Book/Video Link" oninput="generateVideoCover()">
+    <input type="text" id="itemTitle" placeholder="Item Title">
+    <select id="itemType" onchange="toggleCoverInput()">
+        <option value="book">Book</option>
+        <option value="video">Video</option>
+    </select>
+    <button onclick="addItem()">Add Item</button>
+</div>
+
+
+
+<div class="item-list" id="itemList"></div>
+
+<script src="admin_library.js"></script>
+<script src="header_navbar.js"></script>
+<script src="admin_header_navbar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="library.css">
+    <link rel="stylesheet" href="header_navbar.css">
+    <link rel="stylesheet" href="admin_header_navbar.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="jsonbin-db.js"></script>
+
+</head>
+<body>
+    <header>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo left">
+        <h1 class="title"><a href="index.html">NAZRUL MESS</a></h1>
+        <div class="search-icon" onclick="toggleSearch()">🔍</div>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo right">
+        
+        <div class="search-popup" id="searchPopup">
+          <span class="close-search" onclick="toggleSearch()"></span>
+          <input type="text" id="searchInput" placeholder="Search library...">
+        </div>
+    </header>
+
+  <h1>📚 Library </h1>
+  <div class="library">
+  
+  </div>
+
+  <div style="text-align:center; margin: 20px;">
+    <button id="backButton" onclick="backToLibrary()" style="display:none; padding: 10px 20px; background: #8A2BE2; color: white; border: none; border-radius: 8px; cursor: pointer;">🔙 Back to Library</button>
+  </div>
+  
+  <div id="viewerSection" style="transition: all 0.5s ease;">
+      <iframe id="bookViewer" style="display: none; width:100%; height:500px;" frameborder="0"></iframe>
+      <div id="videoIframeContainer" style="display: none; width:100%; height:500px;"></div>
+  </div>
+
+
+  <script src="library.js"></script>
+  <script src="header_navbar.js"></script>
+  <script src="admin_header_navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+
+
+body {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+.member-form {
+    max-width: 500px;
+    margin: auto;
+    text-align: center;
+    background: rgb(207, 228, 245);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    text-align: center;
+}
+input, button {
+    margin: 10px;
+    padding: 10px;
+    width: 90%;
+    max-width: 400px;
+}
+.actions {
+    margin-top: 20px;
+}
+table {
+    margin-top: 30px;
+    border-collapse: collapse;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #e7e7ff;
+}
+th, td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #333;
+}
+th {
+    background-color: #9370DB;
+    color: white;
+}
+tr:hover {
+    background-color: #d0d0f5;
+}
+.delete-btn {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+}
+.edit-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+}

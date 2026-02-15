@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="header_navbar.css">
+    <link rel="stylesheet" href="admin_header_navbar.css">
+</head>
+<body>
+    <header>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo left">
+        <h1 class="title"><a href="index.html">NAZRUL MESS</a></h1>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo_right">
+        
+    </header>
+
+    <h1 style="text-align:center;">⚙️ Admin Dashboard</h1>
+
+    <div class="dashboard-container">
+        <div class="dashboard-card" onclick="window.location='admin_home.html'">
+            <div class="card-icon">🖼️</div>
+            <h2>Manage Images</h2>
+            <p>Update home screen images</p>
+        </div>
+        
+        <div class="dashboard-card" onclick="window.location='admin_member.html'">
+            <div class="card-icon">👥</div>
+            <h2>Manage Members</h2>
+            <p>Add/edit member details</p>
+        </div>
+        
+        <div class="dashboard-card" onclick="window.location='admin_gallery.html'">
+            <div class="card-icon">📷</div>
+            <h2>Manage Gallery</h2>
+            <p>Update photo gallery</p>
+        </div>
+        
+        <div class="dashboard-card" onclick="window.location='admin_library.html'">
+            <div class="card-icon">📚</div>
+            <h2>Manage Library</h2>
+            <p>Add/remove books & videos</p>
+        </div>
+
+        <div class="dashboard-card" onclick="window.location='admin_alumni.html'">
+            <div class="card-icon">👥</div>
+            <h2>Manage Alumni</h2>
+            <p>Update management team</p>
+        </div>
+
+        <div class="dashboard-card" onclick="window.location='admin_supervision.html'">
+            <div class="card-icon">👥</div>
+            <h2>Update Management</h2>
+            <p>Update management team</p>
+        </div>
+    </div>
+
+
+    <script src="admin.js"></script>
+    <script src="header_navbar.js"></script>
+    <script src="admin_header_navbar.js"></script>
+    
+</body>
+</html>

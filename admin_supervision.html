@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Update Management</title>
+    <link rel="stylesheet" href="admin_supervision.css">
+    <link rel="stylesheet" href="header_navbar.css">
+    <link rel="stylesheet" href="admin_header_navbar.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="jsonbin-db.js"></script>
+   
+</head>
+<body>
+    <header>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo left">
+        <h1 class="title"><a href="index.html">NAZRUL MESS</a></h1>
+        <img src="Photo/mess_logo.png" alt="Nazrul Mess Logo" class="logo_right">
+    </header>
+
+    <h1 style="text-align:center;">Update Mess Management</h1>
+
+    <div class="management-form">
+        <form id="updateForm">
+            <div class="form-group">
+                <label for="positionSelect">Position:</label>
+                <select id="positionSelect" required>
+                    <option value="">-- Select Position --</option>
+                    <option value="Mess Super">Mess Super</option>
+                    <option value="Vice Mess Super">Vice Mess Super</option>
+                    <option value="Meal Manager">Meal Manager</option>
+                    <option value="Water Manager">Water Manager</option>
+                    <option value="Cleaning Manager">Cleaning Manager</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="managerName">Manager Name:</label>
+                <input type="text" id="managerName" placeholder="Enter manager name" required>
+            </div>
+            <button type="submit" class="update-btn">Update Manager</button>
+        </form>
+    </div>
+
+    <h2 style="text-align:center;">Current Management</h2>
+    <div class="management-display" id="managementDisplay"></div>
+
+    <script src="admin_supervision.js"></script>
+    <script src="header_navbar.js"></script>
+    <script src="admin_header_navbar.js"></script>
+</body>
+</html>
